@@ -1,3 +1,13 @@
-/* You can add global styles to this file, and also import other style files */
-
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap');
 @import 'tailwindcss';
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-brand: var(--brand);
+  --color-signal: var(--signal);
+  --color-danger: var(--danger);
+}
+body { background: var(--paper); color: var(--ink); font-family: 'Atkinson Hyperlegible', sans-serif; }
+@page { margin: 4mm; }

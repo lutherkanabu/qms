@@ -1,59 +1,21 @@
 # QueueManagementWeb
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+create an outpatient ticket at /intake and open its tracking link. In another tab, go to /login, then click "Call next patient", "Patient arrived" and "Registration done". The tracker should follow each step and then show the patient waiting for Triage.
 
-## Development server
+Test username	Station
+reception	Registration (outpatient, specialist, dialysis)
+labdesk	Laboratory walk-in registration
+raddesk	Radiology walk-in registration
 
-To start a local development server, run:
+All three use the password demo123. These accounts exist only in the mock.
 
-```bash
-ng serve
-```
+New test accounts (password demo123):
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Username	Station page
+nurse	Triage
+doctor1, doctor2	Outpatient doctor pool
+specialist	Specialist clinic
+labtech, radtech	Laboratory, Radiology
+pharmacist	Pharmacy demo12345
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Use a separate, freshly opened tab for each person. To test the review loop
